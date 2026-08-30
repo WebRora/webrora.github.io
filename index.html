@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Review & Repair | Expert Device Repair</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: #1a1a2e;
+      background: #f8fafc;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #38bdf8;
+      text-decoration: none;
+    }
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      margin-left: 24px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #38bdf8; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: white;
+      padding: 80px 0 100px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      color: #94a3b8;
+      max-width: 600px;
+      margin: 0 auto 32px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+      font-size: 1.05rem;
+    }
+    .btn-primary {
+      background: #25D366;
+      color: white;
+    }
+    .btn-primary:hover {
+      background: #1da851;
+      transform: translateY(-2px);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: white;
+      border: 2px solid #38bdf8;
+      margin-left: 12px;
+    }
+    .btn-secondary:hover {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+
+    /* Sections */
+    section { padding: 70px 0; }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 24px;
+      text-align: center;
+      color: #0f172a;
+    }
+    .about-content {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 1.15rem;
+      color: #475569;
+    }
+    .about-content p { margin-bottom: 16px; }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .service-card {
+      background: white;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .service-card:hover { transform: translateY(-5px); }
+    .service-card h3 {
+      color: #0f172a;
+      margin: 12px 0 8px;
+    }
+    .service-card p { color: #64748b; font-size: 0.95rem; }
+
+    /* Contact */
+    .contact-section {
+      background: #0f172a;
+      color: white;
+    }
+    .contact-section h2 { color: white; }
+    .contact-box {
+      background: #1e293b;
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+    }
+    .phone-number {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #38bdf8;
+      margin: 16px 0 24px;
+      letter-spacing: 1px;
+    }
+    .contact-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+      justify-content: center;
+    }
+    .btn-call {
+      background: #38bdf8;
+      color: #0f172a;
+      justify-content: center;
+    }
+
+    /* Footer */
+    footer {
+      background: #020617;
+      color: #94a3b8;
+      text-align: center;
+      padding: 24px;
+      font-size: 0.9rem;
+    }
+    footer a { color: #38bdf8; text-decoration: none; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      .btn-secondary { margin-left: 0; margin-top: 12px; }
+      nav a { margin-left: 12px; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">Review & Repair</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Fast & Reliable Device Repair</h1>
+      <p>Professional phone, tablet and gadget repair with honest reviews and transparent pricing.</p>
+      <div>
+        <a href="https://wa.me/97455176590" class="btn btn-primary" target="_blank">
+          💬 WhatsApp Us
+        </a>
+        <a href="tel:+97455176590" class="btn btn-secondary">
+          📞 Call Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <div class="about-content">
+        <p>
+          Welcome to <strong>Review & Repair</strong> — your trusted local experts for smartphone, tablet, and electronics repair.
+        </p>
+        <p>
+          We combine honest device reviews with professional repair services. Whether your screen is cracked, battery is dying, or you need a quick diagnosis, our skilled technicians are here to help.
+        </p>
+        <p>
+          Quality parts • Fast turnaround • Fair prices • Friendly service
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" style="background: #f1f5f9;">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div style="font-size: 2.5rem;">📱</div>
+          <h3>Screen Replacement</h3>
+          <p>Original quality screens for iPhone, Samsung, and more.</p>
+        </div>
+        <div class="service-card">
+          <div style="font-size: 2.5rem;">🔋</div>
+          <h3>Battery Replacement</h3>
+          <p>Restore your battery health and get longer usage time.</p>
+        </div>
+        <div class="service-card">
+          <div style="font-size: 2.5rem;">💧</div>
+          <h3>Water Damage</h3>
+          <p>Professional cleaning and component-level repair.</p>
+        </div>
+        <div class="service-card">
+          <div style="font-size: 2.5rem;">🔧</div>
+          <h3>General Diagnostics</h3>
+          <p>Quick and accurate problem detection for any device.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="contact-box">
+        <p style="color:#94a3b8; margin-bottom:8px;">Call or WhatsApp us anytime</p>
+        <div class="phone-number">+974 5517 6590</div>
+        <div class="contact-buttons">
+          <a href="https://wa.me/97455176590" class="btn btn-whatsapp" target="_blank">
+            💬 Chat on WhatsApp
+          </a>
+          <a href="tel:+97455176590" class="btn btn-call">
+            📞 Call +974 5517 6590
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Review & Repair. All rights reserved.</p>
+      <p style="margin-top:8px;"> 
+        WhatsApp / Call: <a href="tel:+97455176590">+974 5517 6590</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
